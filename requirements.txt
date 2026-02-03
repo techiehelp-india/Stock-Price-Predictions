@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+keras
+flask
+yfinance
+scikit-learn
+pandas-datareader
+plotly
